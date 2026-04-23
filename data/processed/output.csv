@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,quantity,order_date,name,city,country,product_name,category,price,total_price
+1,101,1001,2,2024-01-01,Alice,New York,USA,Laptop,Electronics,1000,2000
+2,102,1002,1,2024-01-02,Bob,Chicago,USA,Phone,Electronics,500,500
+3,101,1003,5,2024-01-03,Alice,New York,USA,Headphones,Accessories,100,500
